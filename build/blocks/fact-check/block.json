@@ -1,0 +1,100 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "verdictly/fact-check",
+  "version": "1.0.0",
+  "title": "Verdictly",
+  "category": "text",
+  "description": "Show a claim from this post and its verdict.",
+  "keywords": [
+    "claim",
+    "verdict",
+    "claimreview",
+    "fact check"
+  ],
+  "textdomain": "verdictly",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "attributes": {
+    "claimId": {
+      "type": "string",
+      "default": ""
+    },
+    "boxStyle": {
+      "type": "string",
+      "enum": [
+        "",
+        "card",
+        "scale",
+        "stamp"
+      ],
+      "default": ""
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "",
+        "expanded",
+        "compact"
+      ],
+      "default": ""
+    },
+    "scheme": {
+      "type": "string",
+      "enum": [
+        "",
+        "theme",
+        "light",
+        "dark",
+        "auto"
+      ],
+      "default": ""
+    },
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "headingLevel": {
+      "type": "string",
+      "enum": [
+        "",
+        "h2",
+        "h3",
+        "h4",
+        "none"
+      ],
+      "default": ""
+    },
+    "parts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "open": {
+      "type": "boolean"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "text": true,
+      "background": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css"
+}

@@ -1,0 +1,1472 @@
+# Copyright (C) 2026 A Rather Good Idea
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Verdictly - Fact Check Verdicts for ClaimReview 0.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/verdictly\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-21T02:52:05+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: verdictly\n"
+
+#. Plugin Name of the plugin
+#: verdictly.php
+msgid "Verdictly - Fact Check Verdicts for ClaimReview"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: verdictly.php
+msgid "https://arathergoodidea.com/plugins/verdictly/"
+msgstr ""
+
+#. Description of the plugin
+#: verdictly.php
+msgid "Publish fact checks with ClaimReview structured data and show readers a clear verdict box."
+msgstr ""
+
+#. Author of the plugin
+#: verdictly.php
+#: includes/Admin/SettingsPage.php:98
+#: includes/Admin/SettingsPage.php:137
+msgid "A Rather Good Idea"
+msgstr ""
+
+#. Author URI of the plugin
+#: verdictly.php
+msgid "https://arathergoodidea.com/"
+msgstr ""
+
+#: includes/Admin/Editor.php:58
+#: includes/Admin/SettingsPage.php:62
+#: includes/Admin/SettingsPage.php:63
+#: includes/Admin/SettingsPage.php:91
+#: build/blocks/fact-check/index.js:2
+#: build/editor.js:21
+msgid "Verdictly"
+msgstr ""
+
+#: includes/Admin/Editor.php:76
+#: build/editor.js:21
+msgid "Use site setting"
+msgstr ""
+
+#: includes/Admin/Editor.php:77
+#: build/editor.js:21
+msgid "Don’t insert automatically"
+msgstr ""
+
+#: includes/Admin/Editor.php:78
+#: build/editor.js:21
+#: build/settings.js:8
+msgid "Above the content"
+msgstr ""
+
+#: includes/Admin/Editor.php:79
+#: build/editor.js:21
+#: build/settings.js:8
+msgid "Below the content"
+msgstr ""
+
+#: includes/Admin/Editor.php:80
+#: build/editor.js:21
+#: build/settings.js:8
+msgid "After the first paragraph"
+msgstr ""
+
+#: includes/Admin/Editor.php:87
+msgid "The claim editor needs JavaScript."
+msgstr ""
+
+#: includes/Admin/Editor.php:90
+#: build/editor.js:21
+msgid "Show the box automatically"
+msgstr ""
+
+#: includes/Admin/Editor.php:100
+msgid "Output ClaimReview structured data for this post"
+msgstr ""
+
+#. translators: %s: the shortcode.
+#: includes/Admin/Editor.php:106
+#, php-format
+msgid "To place a box yourself, add %s to the content."
+msgstr ""
+
+#. translators: 1: version number, 2: company name linked to its website.
+#: includes/Admin/SettingsPage.php:96
+#, php-format
+msgid "Version %1$s · by %2$s"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:103
+msgid "Verdictly help"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:106
+#: includes/Admin/SettingsPage.php:154
+msgid "Support"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:107
+#: includes/Admin/SettingsPage.php:155
+msgid "Rate the plugin"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:116
+msgid "The settings screen needs JavaScript."
+msgstr ""
+
+#. translators: 1: company name linked to its website, 2: "rate it on WordPress.org" linked to the review form.
+#: includes/Admin/SettingsPage.php:136
+#, php-format
+msgid "Verdictly is made by %1$s. If it helps your work, please %2$s."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:138
+msgid "rate it on WordPress.org"
+msgstr ""
+
+#. translators: Accessibility text after a link.
+#: includes/Admin/SettingsPage.php:174
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:203
+msgid "Settings"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:124
+#: includes/Frontend/Renderer.php:168
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Fact check"
+msgstr ""
+
+#. translators: %s: verdict, such as "False".
+#: includes/Frontend/Renderer.php:127
+#, php-format
+msgid "Fact check: %s"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:169
+msgid "Claim:"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:171
+msgid "Our verdict:"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:188
+#: includes/Frontend/Renderer.php:235
+#: includes/Frontend/Renderer.php:253
+msgid "Our verdict"
+msgstr ""
+
+#. translators: %s: name of the rating scale.
+#: includes/Frontend/Renderer.php:219
+#, php-format
+msgid "Rating scale: %s"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:262
+msgid "Why we gave this verdict"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:277
+#: build/blocks/fact-check/index.js:2
+#: build/classic.js:5
+#: build/classic.js:6
+#: build/editor.js:5
+#: build/editor.js:6
+msgid "Claim"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:301
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "Where it appeared"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:355
+#: build/blocks/fact-check/index.js:1
+#: build/classic.js:5
+#: build/editor.js:5
+#: build/settings.js:8
+msgid "Media"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:359
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Where the media appeared"
+msgstr ""
+
+#. translators: %s: name of the person or organisation that reviewed the claim.
+#: includes/Frontend/Renderer.php:381
+#, php-format
+msgid "Reviewed by %s"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:395
+msgid "How we rate claims"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:396
+msgid "Corrections policy"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:432
+msgid "Not rated yet"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:509
+msgid "Original, not altered"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:510
+msgid "Shown out of context"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:511
+msgid "Edited or cropped"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:512
+msgid "Transformed or fabricated"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:513
+msgid "Staged"
+msgstr ""
+
+#: includes/Frontend/Renderer.php:514
+msgid "Satire or parody"
+msgstr ""
+
+#: includes/Rating/Scales.php:220
+msgid "Untitled scale"
+msgstr ""
+
+#: includes/Rating/StarterScale.php:35
+msgid "Standard"
+msgstr ""
+
+#: includes/Rating/StarterScale.php:40
+msgid "True"
+msgstr ""
+
+#: includes/Rating/StarterScale.php:41
+msgid "Accurate, with nothing significant missing."
+msgstr ""
+
+#: includes/Rating/StarterScale.php:49
+msgid "Mostly true"
+msgstr ""
+
+#: includes/Rating/StarterScale.php:50
+msgid "Accurate, but needs clarification or more context."
+msgstr ""
+
+#: includes/Rating/StarterScale.php:58
+msgid "Misleading"
+msgstr ""
+
+#: includes/Rating/StarterScale.php:59
+msgid "Partly accurate, but leaves a false impression."
+msgstr ""
+
+#: includes/Rating/StarterScale.php:67
+msgid "Partly false"
+msgstr ""
+
+#: includes/Rating/StarterScale.php:68
+msgid "Contains significant errors."
+msgstr ""
+
+#: includes/Rating/StarterScale.php:76
+msgid "False"
+msgstr ""
+
+#: includes/Rating/StarterScale.php:77
+msgid "Not accurate."
+msgstr ""
+
+#: includes/Rating/StarterScale.php:85
+msgid "Unverified"
+msgstr ""
+
+#: includes/Rating/StarterScale.php:86
+msgid "There is not enough evidence either way."
+msgstr ""
+
+#: includes/Tools/Transfer.php:113
+msgid "The file is not a Verdictly CSV export. It needs a header row with post_slug and claim columns."
+msgstr ""
+
+#: includes/Tools/Transfer.php:114
+msgid "The file is not a Verdictly JSON export."
+msgstr ""
+
+#: build/blocks/fact-check/index.js:1
+#: build/classic.js:1
+#: build/editor.js:1
+msgid "(No claim text yet)"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:1
+#: build/settings.js:8
+msgid "Who made the claim and where"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:1
+#: build/classic.js:9
+#: build/editor.js:9
+#: build/settings.js:8
+msgid "Explanation"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:1
+#: build/settings.js:8
+msgid "Reviewer"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:1
+#: build/classic.js:11
+#: build/editor.js:11
+#: build/settings.js:8
+msgid "Review date"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:1
+#: build/settings.js:8
+msgid "Methodology and corrections links"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:1
+#: build/settings.js:8
+msgid "Rating scale (Scale style)"
+msgstr ""
+
+#. translators: %s: the site's default value.
+#: build/blocks/fact-check/index.js:2
+#: build/classic.js:11
+#: build/editor.js:11
+#, js-format
+msgid "Site default (%s)"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+msgid "Show"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+msgid "All claims in this post"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+msgid "Edit claims"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+msgid "Appearance"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Style"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Claim card"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Scale"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Stamp"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Layout"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Expanded"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Compact"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Colours"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Theme colours"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Light"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Dark"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Follow the reader’s system"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Heading"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "Heading level"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/settings.js:8
+msgid "No heading"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+msgid "Show the explanation open"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+msgid "Parts"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+msgid "Use the site’s parts"
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+msgid "Add claims in the Verdictly sidebar. The box shows them here."
+msgstr ""
+
+#: build/blocks/fact-check/index.js:2
+#: build/editor.js:21
+msgid "Open the Verdictly sidebar"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+#: build/settings.js:1
+msgid "Copy in the Media Library (optional)"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+#: build/settings.js:1
+msgid "An image copy is shown in the box. Any copy is linked in the structured data."
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+#: build/settings.js:1
+msgid "Replace"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+#: build/settings.js:1
+msgid "Choose from the Media Library"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+#: build/settings.js:1
+msgid "Remove"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+msgid "Refresh structured data"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+msgid "Show structured data"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+msgid "The structured data could not be loaded. Check your connection and try again."
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+msgid "This claim produces no structured data yet. It needs claim text and a verdict."
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+#: build/settings.js:14
+msgid "Structured data"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+msgid "Copied"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+msgid "Copy"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+msgid "Enter a full web address, starting with https://"
+msgstr ""
+
+#: build/classic.js:1
+#: build/editor.js:1
+msgid "Enter a date as year, month and day."
+msgstr ""
+
+#. translators: %d: number of characters.
+#: build/classic.js:2
+#: build/editor.js:2
+#, js-format
+msgid "Google recommends keeping the claim under %d characters."
+msgstr ""
+
+#: build/classic.js:2
+#: build/editor.js:2
+msgid "Enter the claim."
+msgstr ""
+
+#: build/classic.js:2
+#: build/editor.js:2
+msgid "Choose a verdict."
+msgstr ""
+
+#: build/classic.js:2
+#: build/editor.js:2
+msgid "Readers understand a verdict better with a short explanation."
+msgstr ""
+
+#: build/classic.js:2
+#: build/editor.js:2
+msgid "Say who made the claim, if you know."
+msgstr ""
+
+#: build/classic.js:2
+#: build/editor.js:2
+msgid "Use only lowercase letters, numbers and hyphens."
+msgstr ""
+
+#: build/classic.js:2
+#: build/editor.js:2
+msgid "Enter the reviewer’s name."
+msgstr ""
+
+#: build/classic.js:2
+#: build/editor.js:2
+msgid "Choose what was done to the media."
+msgstr ""
+
+#: build/classic.js:2
+#: build/editor.js:2
+msgid "Add where the media appeared, or choose a copy from the Media Library."
+msgstr ""
+
+#. translators: %s: tab name, such as "Verdict".
+#: build/classic.js:3
+#: build/editor.js:3
+#, js-format
+msgid "%s (needs attention)"
+msgstr ""
+
+#: build/classic.js:3
+#: build/editor.js:3
+msgid "Add a claim"
+msgstr ""
+
+#. translators: %d: claim number.
+#: build/classic.js:4
+#: build/classic.js:17
+#: build/editor.js:4
+#: build/editor.js:17
+#, js-format
+msgid "Edit claim %d"
+msgstr ""
+
+#. translators: %d: number of problems.
+#: build/classic.js:5
+#: build/editor.js:5
+#, js-format
+msgid "Fix %d problem before saving. It is marked below."
+msgid_plural "Fix %d problems before saving. They are marked below."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/classic.js:5
+#: build/editor.js:5
+msgid "Source"
+msgstr ""
+
+#: build/classic.js:5
+#: build/classic.js:9
+#: build/editor.js:5
+#: build/editor.js:9
+msgid "Verdict"
+msgstr ""
+
+#: build/classic.js:5
+#: build/editor.js:5
+msgid "Advanced"
+msgstr ""
+
+#: build/classic.js:5
+#: build/editor.js:5
+msgid "Cancel"
+msgstr ""
+
+#. translators: %d: number of problems.
+#: build/classic.js:6
+#: build/editor.js:6
+#, js-format
+msgid "The claim has %d problem to fix before saving."
+msgid_plural "The claim has %d problems to fix before saving."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/classic.js:6
+#: build/editor.js:6
+msgid "Save claim"
+msgstr ""
+
+#. translators: 1: number of characters, 2: recommended maximum.
+#: build/classic.js:7
+#: build/editor.js:7
+#, js-format
+msgid "The claim as it was made, or a short summary. %1$d of %2$d recommended characters."
+msgstr ""
+
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "Date the claim was made"
+msgstr ""
+
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "Who made the claim"
+msgstr ""
+
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "They are"
+msgstr ""
+
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "A person"
+msgstr ""
+
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "An organisation"
+msgstr ""
+
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "Job title"
+msgstr ""
+
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "Their website or profile"
+msgstr ""
+
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "Where it was said"
+msgstr ""
+
+#: build/classic.js:7
+#: build/editor.js:7
+msgid "For example: “TV debate” or “Post on X”."
+msgstr ""
+
+#. translators: %d: link number.
+#: build/classic.js:8
+#: build/editor.js:8
+#, js-format
+msgid "Link %d"
+msgstr ""
+
+#. translators: %d: link number.
+#: build/classic.js:9
+#: build/editor.js:9
+#, js-format
+msgid "Remove link %d"
+msgstr ""
+
+#: build/classic.js:9
+#: build/editor.js:9
+msgid "Add a link"
+msgstr ""
+
+#: build/classic.js:9
+#: build/editor.js:9
+msgid "Where it first appeared"
+msgstr ""
+
+#: build/classic.js:9
+#: build/editor.js:9
+msgid "Not known"
+msgstr ""
+
+#: build/classic.js:9
+#: build/editor.js:9
+msgid "the post author"
+msgstr ""
+
+#: build/classic.js:9
+#: build/editor.js:9
+msgid "Choose a verdict"
+msgstr ""
+
+#: build/classic.js:9
+#: build/editor.js:9
+msgid "One or two sentences, shown in the box under the verdict."
+msgstr ""
+
+#: build/classic.js:9
+#: build/editor.js:9
+msgid "Verdict text for search engines (optional)"
+msgstr ""
+
+#. translators: %s: verdict label.
+#: build/classic.js:10
+#: build/editor.js:10
+#, js-format
+msgid "Leave empty to use “%s”."
+msgstr ""
+
+#: build/classic.js:10
+#: build/editor.js:10
+msgid "Leave empty to use the verdict label."
+msgstr ""
+
+#: build/classic.js:10
+#: build/editor.js:10
+msgid "Reviewed by"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "organisation"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+#: build/settings.js:1
+msgid "The organisation"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+#: build/settings.js:1
+msgid "The post author"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Someone else"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Reviewer’s name"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Leave empty to use the post date."
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "This check is about an image, video or audio"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Adds MediaReview structured data and shows the media in the box."
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Type of media"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Image"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Video"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Audio"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "What was done to it"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Choose one"
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "The post or page where the image, video or audio was shared."
+msgstr ""
+
+#: build/classic.js:11
+#: build/editor.js:11
+msgid "Anchor"
+msgstr ""
+
+#. translators: %s: link fragment, such as #claim-1.
+#: build/classic.js:12
+#: build/editor.js:12
+#, js-format
+msgid "Links to this claim end in %s."
+msgstr ""
+
+#: build/classic.js:12
+#: build/editor.js:12
+msgid "Leave this claim out of the structured data"
+msgstr ""
+
+#. translators: %d: new position of the claim.
+#: build/classic.js:13
+#: build/editor.js:13
+#, js-format
+msgid "Claim moved to position %d."
+msgstr ""
+
+#. translators: %d: number of claims.
+#: build/classic.js:14
+#: build/editor.js:14
+#, js-format
+msgid "This post has %d claim saved by Full Fact’s ClaimReview plugin. It shows on your site as it is. Convert it to edit it here."
+msgid_plural "This post has %d claims saved by Full Fact’s ClaimReview plugin. They show on your site as they are. Convert them to edit them here."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/classic.js:14
+#: build/editor.js:14
+msgid "Full Fact claims converted. Choose a verdict for each one, then update the post."
+msgstr ""
+
+#: build/classic.js:14
+#: build/editor.js:14
+msgid "Convert claims"
+msgstr ""
+
+#: build/classic.js:14
+#: build/editor.js:14
+#: build/editor.js:21
+msgid "Claims in this post"
+msgstr ""
+
+#. translators: %d: claim number.
+#: build/classic.js:15
+#: build/editor.js:15
+#, js-format
+msgid "Claim %d"
+msgstr ""
+
+#: build/classic.js:15
+#: build/editor.js:15
+msgid "Needs a verdict"
+msgstr ""
+
+#. translators: %d: claim number.
+#: build/classic.js:16
+#: build/editor.js:16
+#, js-format
+msgid "Delete claim %d?"
+msgstr ""
+
+#: build/classic.js:16
+#: build/editor.js:16
+msgid "Delete this claim?"
+msgstr ""
+
+#: build/classic.js:16
+#: build/editor.js:16
+msgid "Claim deleted."
+msgstr ""
+
+#: build/classic.js:16
+#: build/classic.js:20
+#: build/editor.js:16
+#: build/editor.js:20
+msgid "Delete"
+msgstr ""
+
+#: build/classic.js:16
+#: build/editor.js:16
+msgid "Keep"
+msgstr ""
+
+#: build/classic.js:17
+#: build/editor.js:17
+msgid "Edit"
+msgstr ""
+
+#. translators: %d: claim number.
+#: build/classic.js:18
+#: build/editor.js:18
+#, js-format
+msgid "Move claim %d up"
+msgstr ""
+
+#. translators: %d: claim number.
+#: build/classic.js:19
+#: build/editor.js:19
+#, js-format
+msgid "Move claim %d down"
+msgstr ""
+
+#. translators: %d: claim number.
+#: build/classic.js:20
+#: build/editor.js:20
+#, js-format
+msgid "Delete claim %d"
+msgstr ""
+
+#: build/classic.js:20
+#: build/editor.js:20
+#: build/editor.js:21
+msgid "No claims yet."
+msgstr ""
+
+#: build/classic.js:20
+#: build/editor.js:20
+msgid "Add claim"
+msgstr ""
+
+#: build/classic.js:20
+#: build/editor.js:20
+msgid "Claim added."
+msgstr ""
+
+#: build/classic.js:20
+#: build/editor.js:20
+msgid "Claim saved."
+msgstr ""
+
+#. translators: 1: number of claims, 2: verdict of the first claim.
+#: build/editor.js:21
+#, js-format
+msgid "%1$d claim · %2$s"
+msgid_plural "%1$d claims · %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/editor.js:21
+msgid "needs a verdict"
+msgstr ""
+
+#: build/editor.js:21
+msgid "On this post"
+msgstr ""
+
+#: build/editor.js:21
+msgid "A Verdictly block or shortcode in the content always takes the place of the automatic box."
+msgstr ""
+
+#: build/editor.js:21
+msgid "Output ClaimReview structured data"
+msgstr ""
+
+#: build/editor.js:21
+msgid "Structured data is turned off for the whole site in Settings → Verdictly."
+msgstr ""
+
+#: build/settings.js:1
+msgid "None"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Organisation name"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Organisation website"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Logo"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Used in the structured data. Choose a square or wide image."
+msgstr ""
+
+#: build/settings.js:1
+msgid "Profiles"
+msgstr ""
+
+#: build/settings.js:1
+msgid "One web address per line: social media, your IFCN or EFCSN listing, Wikipedia."
+msgstr ""
+
+#: build/settings.js:1
+msgid "Methodology page"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Linked from the box as “How we rate claims”."
+msgstr ""
+
+#: build/settings.js:1
+msgid "Corrections policy page"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Reviewed by, by default"
+msgstr ""
+
+#: build/settings.js:1
+msgid "A name I enter"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Reviewer name"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Post types that can have fact checks"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Check mark"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Check mark with dash"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Warning"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Half circle"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Cross"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Question mark"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Information"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Flag"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Verdicts editors can choose from. Removing a verdict that posts use leaves those posts without a verdict."
+msgstr ""
+
+#: build/settings.js:1
+msgid "Verdicts are in order, best first"
+msgstr ""
+
+#: build/settings.js:1
+msgid "Ordered scales give each verdict a rating value in the structured data, and can use the Scale style."
+msgstr ""
+
+#. translators: 1: position, 2: verdict label.
+#: build/settings.js:2
+#, js-format
+msgid "Verdict %1$d: %2$s"
+msgstr ""
+
+#: build/settings.js:2
+msgid "(no label)"
+msgstr ""
+
+#: build/settings.js:2
+msgid "Label"
+msgstr ""
+
+#: build/settings.js:2
+msgid "Icon"
+msgstr ""
+
+#: build/settings.js:2
+msgid "Meaning"
+msgstr ""
+
+#: build/settings.js:2
+msgid "Shown to editors when they choose a verdict."
+msgstr ""
+
+#: build/settings.js:2
+msgid "Part of the order"
+msgstr ""
+
+#: build/settings.js:2
+msgid "No rating value, for verdicts such as “Unverified”."
+msgstr ""
+
+#. translators: 1: rating value, 2: best value.
+#: build/settings.js:3
+#, js-format
+msgid "Rating value %1$d of %2$d."
+msgstr ""
+
+#: build/settings.js:3
+msgid "Colour on light backgrounds"
+msgstr ""
+
+#: build/settings.js:3
+msgid "Colour on dark backgrounds"
+msgstr ""
+
+#. translators: %s: verdict label.
+#: build/settings.js:4
+#, js-format
+msgid "Move %s up"
+msgstr ""
+
+#. translators: %s: verdict label.
+#: build/settings.js:5
+#, js-format
+msgid "Move %s down"
+msgstr ""
+
+#: build/settings.js:5
+msgid "Verdict removed."
+msgstr ""
+
+#. translators: %s: verdict label.
+#: build/settings.js:6
+#, js-format
+msgid "Remove %s"
+msgstr ""
+
+#: build/settings.js:6
+msgid "verdict"
+msgstr ""
+
+#: build/settings.js:6
+msgid "Add verdict"
+msgstr ""
+
+#. translators: %s: contrast ratio, such as 5.2.
+#: build/settings.js:7
+#, js-format
+msgid "Contrast %s:1. Readable as text."
+msgstr ""
+
+#. translators: 1: contrast ratio, 2: required ratio.
+#: build/settings.js:8
+#, js-format
+msgid "Contrast %1$s:1. Text needs at least %2$s:1 to be readable. Choose a stronger colour."
+msgstr ""
+
+#: build/settings.js:8
+msgid "Video shows the new metro station flooded last week."
+msgstr ""
+
+#: build/settings.js:8
+msgid "Viral social media post"
+msgstr ""
+
+#: build/settings.js:8
+msgid "The footage is real but was filmed in 2019 at a different station. This is an example."
+msgstr ""
+
+#: build/settings.js:8
+msgid "Pick the level that fits the headings around the box."
+msgstr ""
+
+#: build/settings.js:8
+msgid "Parts to show"
+msgstr ""
+
+#: build/settings.js:8
+msgid "Show the explanation open (Stamp style)"
+msgstr ""
+
+#: build/settings.js:8
+msgid "Insert the box automatically"
+msgstr ""
+
+#: build/settings.js:8
+msgid "Posts with a Verdictly block or shortcode are skipped. Editors can override this per post."
+msgstr ""
+
+#: build/settings.js:8
+msgid "Off"
+msgstr ""
+
+#: build/settings.js:8
+msgid "On these post types"
+msgstr ""
+
+#: build/settings.js:8
+msgid "Load the plugin’s styles"
+msgstr ""
+
+#: build/settings.js:8
+msgid "Turn off if your theme styles the box itself."
+msgstr ""
+
+#: build/settings.js:8
+msgid "Preview verdict"
+msgstr ""
+
+#: build/settings.js:8
+msgid "Uses the saved scales. Save to see changes to the scales here."
+msgstr ""
+
+#: build/settings.js:8
+msgid "Preview"
+msgstr ""
+
+#: build/settings.js:8
+msgid "Yoast SEO is active. Fact checks are added to its structured data graph."
+msgstr ""
+
+#: build/settings.js:8
+msgid "Rank Math is active. On posts where Rank Math already outputs a ClaimReview, this plugin shows only the box."
+msgstr ""
+
+#: build/settings.js:8
+msgid "All in One SEO is active. On posts where it already outputs a ClaimReview, this plugin shows only the box."
+msgstr ""
+
+#: build/settings.js:8
+msgid "Full Fact’s ClaimReview plugin is active. Its output is removed on posts this plugin handles, so reviews are not printed twice. You can deactivate it when you are ready."
+msgstr ""
+
+#. translators: %d: number of posts.
+#: build/settings.js:9
+#, js-format
+msgid "%d post has Full Fact data and is read automatically."
+msgid_plural "%d posts have Full Fact data and are read automatically."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/settings.js:9
+msgid "Output ClaimReview and MediaReview structured data"
+msgstr ""
+
+#: build/settings.js:9
+msgid "Editors can also turn it off for single posts."
+msgstr ""
+
+#: build/settings.js:9
+msgid "On this site"
+msgstr ""
+
+#: build/settings.js:9
+msgid "No SEO plugin with fact-check schema was found. The plugin prints its own structured data."
+msgstr ""
+
+#: build/settings.js:9
+msgid "The export failed. Try again."
+msgstr ""
+
+#. translators: %d: number of posts.
+#: build/settings.js:10
+#, js-format
+msgid "This file will replace the claims of %d post."
+msgid_plural "This file will replace the claims of %d posts."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of posts.
+#: build/settings.js:11
+#, js-format
+msgid "Imported claims into %d post."
+msgid_plural "Imported claims into %d posts."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of claims.
+#: build/settings.js:12
+#, js-format
+msgid "%d claim in total."
+msgid_plural "%d claims in total."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/settings.js:12
+msgid "Settings are included."
+msgstr ""
+
+#. translators: %d: number of scales.
+#: build/settings.js:13
+#, js-format
+msgid "%d rating scale is included."
+msgid_plural "%d rating scales are included."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: list of post slugs.
+#: build/settings.js:14
+#, js-format
+msgid "These posts were not found and are skipped: %s."
+msgstr ""
+
+#: build/settings.js:14
+msgid "The import failed."
+msgstr ""
+
+#: build/settings.js:14
+msgid "Export"
+msgstr ""
+
+#: build/settings.js:14
+msgid "JSON holds every claim, the rating scale and the settings. CSV holds claims only, one row per claim, for spreadsheets."
+msgstr ""
+
+#: build/settings.js:14
+msgid "Export JSON"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Export CSV"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Import"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Choose a Verdictly JSON or CSV export. You see what will change before anything is imported. The claims of each matched post are replaced."
+msgstr ""
+
+#: build/settings.js:14
+msgid "Choose a file to import"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Import now"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Uninstall"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Delete all Verdictly data when the plugin is deleted"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Removes the settings, the rating scale and every claim. Full Fact’s data is never touched. Export first if you may need the data again."
+msgstr ""
+
+#: build/settings.js:14
+msgid "The settings could not be loaded. Reload the page to try again."
+msgstr ""
+
+#: build/settings.js:14
+msgid "Organisation"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Rating scale"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Display"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Import & export"
+msgstr ""
+
+#: build/settings.js:14
+msgid "Settings saved."
+msgstr ""
+
+#: build/settings.js:14
+msgid "The settings could not be saved. Try again."
+msgstr ""
+
+#: build/settings.js:14
+msgid "Save settings"
+msgstr ""
+
+#: build/settings.js:14
+msgid "You have unsaved changes."
+msgstr ""
+
+#: build/blocks/fact-check/block.json
+msgctxt "block title"
+msgid "Verdictly"
+msgstr ""
+
+#: build/blocks/fact-check/block.json
+msgctxt "block description"
+msgid "Show a claim from this post and its verdict."
+msgstr ""
+
+#: build/blocks/fact-check/block.json
+msgctxt "block keyword"
+msgid "claim"
+msgstr ""
+
+#: build/blocks/fact-check/block.json
+msgctxt "block keyword"
+msgid "verdict"
+msgstr ""
+
+#: build/blocks/fact-check/block.json
+msgctxt "block keyword"
+msgid "claimreview"
+msgstr ""
+
+#: build/blocks/fact-check/block.json
+msgctxt "block keyword"
+msgid "fact check"
+msgstr ""
